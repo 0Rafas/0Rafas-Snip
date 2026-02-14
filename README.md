@@ -1,6 +1,4 @@
-<div align="center">
 
-<a href="#"><img src="https://i.imgur.com/x9c0sVz.png" width="150px"/></a>
 
 # 0Rafas Vanity Sniper
 
